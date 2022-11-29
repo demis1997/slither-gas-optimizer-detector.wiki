@@ -603,3 +603,6 @@ That’s why you should wrap the body of the transaction as:
 `}`
 
 And don’t forget to test both functions with the same conditions. Remember the tip “Writing to an existing Storage Slot is cheaper than using a new one.”
+
+
+**## This information was taken from https://betterprogramming.pub/solidity-gas-optimizations-and-tricks-2bcee0f9f1f2 and Posted originally by Vladislav Yaroshuk**
