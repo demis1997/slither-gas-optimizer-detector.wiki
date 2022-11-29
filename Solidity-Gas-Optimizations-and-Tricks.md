@@ -1,4 +1,5 @@
 Welcome to the slither-gas-optimizer-detector wiki!
+I am adding this wiki here so I can post the links for the users in the terminal when slither is run the same way that links are shown for the vulnerabilities 
 
 ## Upgrade Pragma to the Latest Solidity Compiler Version
 Using newer compiler versions and the optimizer gives gas optimizations and additional safety checks for free!
